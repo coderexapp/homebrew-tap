@@ -6,8 +6,8 @@
 # coderex-client/.github/workflows/release.yml. Keep both at two-space indentation
 # — that job anchors its sed on `^  version ` / `^  sha256 `.
 cask "coderex" do
-  version "0.4.50"
-  sha256 "661ccc43753b9699deede40ef8f6e190db2e9804b1baba701c2c9f350abebdba"
+  version "0.4.51"
+  sha256 "97cc655a09d57220ea5e9275ce0bef5ae93bf8973bd5599570b915f86832df41"
 
   # Matches scripts/make-dmg.sh: coderex-<version>-aarch64.dmg, published to the
   # immutable versioned path by the release workflow.

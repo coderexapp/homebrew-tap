@@ -19,7 +19,7 @@
 class Coderex < Formula
   desc "Headless daemon and CLI for running and supervising AI coding agents"
   homepage "https://coderex.com"
-  version "0.4.55"
+  version "0.4.56"
   license :cannot_represent # proprietary — see the LICENSE in the product
 
   # `livecheck` must precede the on_* blocks (brew audit enforces the ordering).
@@ -39,7 +39,7 @@ class Coderex < Formula
     depends_on macos: :sonoma # macOS 14+
     on_arm do
       url "https://releases.coderex.com/#{version}/coderex-#{version}-macos-aarch64.tar.gz"
-      sha256 "a1ff3d239e1593a337412f3d3d45c2c50871959692584efe020e5f1117eafb16" # macos-aarch64
+      sha256 "7aed44fe29adca0bfd95eec049b1509069ed1609eb87c69586deeafef9f30db7" # macos-aarch64
     end
     # No x86_64 macOS build exists; fail at install with a clear reason rather
     # than 404 on a URL that was never published.
@@ -56,11 +56,11 @@ class Coderex < Formula
     # at install time.
     on_intel do
       url "https://releases.coderex.com/#{version}/coderex-#{version}-linux-x86_64.tar.gz"
-      sha256 "b2954a43f31c81e0f75cbd3732f16351725da3e7973291c8d487fc3e2b247237" # linux-x86_64
+      sha256 "4fadae7b0f44952d8490fd70b5be84781d6d394dc58b1fac46be3af6eeebc556" # linux-x86_64
     end
     on_arm do
       url "https://releases.coderex.com/#{version}/coderex-#{version}-linux-aarch64.tar.gz"
-      sha256 "51bb02b545e94f18c6bac00c2311a14ae4e3ef582a53d2e49587580ab21d87b1" # linux-aarch64
+      sha256 "0888e235c6b112619f392c9e85bfd94e46b7b9d1bbc213d3cdbbfd132b2224a0" # linux-aarch64
     end
   end
 
